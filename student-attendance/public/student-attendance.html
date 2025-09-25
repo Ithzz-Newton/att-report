@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="th">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Attendance</title>
+
+  <!-- ฟอนต์ Kanit -->
+  <link href="https://fonts.googleapis.com/css2?family=Kanit:wght@300;400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../src/styles/styles.css" />
+</head>
+<body>
+  <!-- Header -->
+  <header class="app-header">
+    <h1>Student Attendance</h1>
+  </header>
+
+  <!-- เนื้อหาหลัก (มือถือ) -->
+  <main class="app-container">
+    <!-- <p class="intro-text">Lorem</p> -->
+
+    <!-- ปุ่มสัปดาห์: ปุ่มใหญ่ 1 ชิ้น + ลูกศรซ้ายขวาชิดขอบ -->
+    <div class="week-wrap">
+  <div class="btn-week" role="group" aria-label="Week selector">
+    <button id="btnPrev" class="arrow left" aria-label="Previous week">&lt;</button>
+    <span class="label">WEEK <span id="weekNum">01</span></span>
+    <button id="btnNext" class="arrow right" aria-label="Next week">&gt;</button>
+  </div>
+</div>
+
+    <!-- การ์ดกราฟ -->
+    <section class="card">
+      <div class="chart-wrap">
+        <canvas id="doughnutChart" width="300" height="300" aria-label="Attendance chart" role="img"></canvas>
+      </div>
+    </section>
+
+    <!-- การ์ดสรุปสถานะ -->
+    <section class="card list-card">
+      <div class="row">
+        <div class="left2" id="dtText">2025-09-25 09:00</div>
+      </div>
+      <div class="row">
+        <div class="left" id="trackText">Y12 • Track A</div>
+        <div class="right">
+          <span id="statusBadge" class="badge success">On time</span>
+        </div>
+      </div>
+    </section>
+     <section class="card list-card">
+      <div class="row">
+        <div class="left2" id="dtText">2025-09-25 09:00</div>
+      </div>
+      <div class="row">
+        <div class="left" id="trackText">Y12 • Track A</div>
+        <div class="right">
+          <span id="statusBadge" class="badge success">On time</span>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- <footer class="app-footer">
+    <small>Powered by Chart.js</small>
+  </footer> -->
+
+  <!-- Chart.js CDN -->
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <!-- โค้ดของเรา -->
+  <script src="../src/student-attendance.js"></script>
+</body>
+</html>
